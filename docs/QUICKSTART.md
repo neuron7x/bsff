@@ -7,7 +7,7 @@ external user from clone to a verified verdict in minutes. Not clinical, not reg
 
 ## 1. Install
 ```bash
-git clone https://github.com/neuron7xLab/bsff && cd bsff
+git clone https://github.com/neuron7x/bsff && cd bsff
 python -m venv .venv && . .venv/bin/activate
 python -m pip install -U pip && python -m pip install -e ".[dev,stats]"
 bsff selftest          # operational-kernel self-validation

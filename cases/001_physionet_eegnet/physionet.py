@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Real PhysioNet EEG Motor Movement/Imagery (EEGMMI) loader for BSFF-CASE-001.
 
 Loads imagined left-vs-right fist motor imagery (runs 4, 8, 12) for a set of subjects

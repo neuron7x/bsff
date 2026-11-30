@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """External-reference validation gate for the BSFF surrogate engine.
 
 TISEAN (Hegger, Kantz & Schreiber 1999) is the canonical external reference for

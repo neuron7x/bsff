@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->
+<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->
 
 # EVIDENCE_INDEX
 
@@ -36,7 +36,7 @@ Where every claim's evidence lives, and the exact command to reproduce it.
 ## Release / provenance
 | artifact | locator |
 |----------|---------|
-| Release v0.4.0 | https://github.com/neuron7xLab/bsff/releases/tag/v0.4.0 |
+| Release v0.4.0 | https://github.com/neuron7x/bsff/releases/tag/v0.4.0 |
 | SLSA provenance asset | `bsff-v0.4.0.intoto.jsonl` · sha256 `94b5187d11d0defefea17529c5e6f01a7f6b2732d6aa7e2936ebd4c85905f387` |
 | Verify | `gh release download v0.4.0 --pattern '*.intoto.jsonl' && sha256sum bsff-v0.4.0.intoto.jsonl` |
 
@@ -44,12 +44,12 @@ Where every claim's evidence lives, and the exact command to reproduce it.
 | what | where |
 |------|-------|
 | Workflows | `.github/workflows/ci.yml`, `release-artifact.yml`, `security.yml`, `provenance.yml`, `scorecard.yml` |
-| Runs | https://github.com/neuron7xLab/bsff/actions |
+| Runs | https://github.com/neuron7x/bsff/actions |
 | Per-commit status | the GitHub Actions run for that commit SHA |
 
 ## One-command reproduction
 ```bash
-git clone https://github.com/neuron7xLab/bsff && cd bsff
+git clone https://github.com/neuron7x/bsff && cd bsff
 pip install -e '.[dev]'
 python -m pytest -q                       # full suite green — live count in STATUS.md
 python tools/update_status.py --check     # STATUS.md in sync

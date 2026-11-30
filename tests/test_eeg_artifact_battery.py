@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """EEG artifact falsification battery.
 
 Each artifact is generated deterministically, run through the appropriate BSFF

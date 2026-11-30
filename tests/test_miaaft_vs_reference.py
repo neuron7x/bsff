@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Analytical reference validation for the surrogate engines.
 
 TISEAN is the de-facto reference for amplitude-adjusted surrogates, but shelling

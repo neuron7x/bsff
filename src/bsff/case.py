@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Aim BSFF at an *external* claim + signal and emit a verdict case-file.
 
 The rest of the package validates BSFF against synthetic ground truth. This

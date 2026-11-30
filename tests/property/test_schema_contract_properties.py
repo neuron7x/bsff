@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Property gate — schema + evidence-hash contract (P7-P8).
 
 * P7: a ClaimSpec serializes, round-trips, and validates against its JSON Schema —

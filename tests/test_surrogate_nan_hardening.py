@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Regression: a non-finite test statistic must fail closed, never a silent verdict.
 
 Adversarial red-team finding (2026-06): a statistic that silently returns NaN/inf

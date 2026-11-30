@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Adversarial operating-characteristic oracles for the falsification pipeline.
 
 A green badge is only meaningful if the suite KILLS regressions. This module pins

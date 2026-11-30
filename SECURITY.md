@@ -11,7 +11,7 @@
 ## Reporting a vulnerability
 
 Report privately through GitHub Security Advisories:
-<https://github.com/neuron7xLab/bsff/security/advisories/new>
+<https://github.com/neuron7x/bsff/security/advisories/new>
 or by email to <neuron7x@ukr.net>.
 
 We aim to acknowledge a report within **3 business days** and to publish a fix or

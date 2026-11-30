@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """The consolidated verdict gate must itself fail closed under tampered evidence.
 
 The final verdict is the single PASS/FAIL roll-up; if it can be fooled by a doctored

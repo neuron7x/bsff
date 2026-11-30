@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Emit the public JSON Schemas for ClaimSpec and VerdictJSON.
 
 Writes artifacts/schemas/*.schema.json. Re-running must be a no-op when the

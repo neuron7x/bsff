@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Public execution layer: repo-aware wrappers behind ``bsff benchmark`` /
 ``bsff evidence verify`` / ``bsff reproduce bonn-s2``.
 

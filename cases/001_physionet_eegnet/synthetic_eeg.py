@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Labelled ground-truth EEG-shaped generator for BSFF-CASE-001.
 
 The point of this generator is *not* realism — it is **known truth**. It lets the

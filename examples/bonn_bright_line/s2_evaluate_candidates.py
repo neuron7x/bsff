@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """S2 exploratory: evaluate every implemented candidate on G1 (Bonn A/B/E) and G2
 (real-spectrum AR-null of A/B). MIAAFT surrogates are generated once per segment and
 shared across statistic families and candidates."""

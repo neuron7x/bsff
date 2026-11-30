@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Executable NEGATIVE CONTROLS for the meta-verification gate battery.
 
 A gate that only ever passes is indistinguishable from a gate that does nothing.
@@ -241,7 +241,7 @@ def test_branch_protection_fails_on_admin_bypass(monkeypatch, tmp_path):
     monkeypatch.setattr(g, "_gh_json", fake_gh_json)
 
     out = tmp_path / "governance_status.json"
-    rc = g.main(["--repo", "neuron7xLab/bsff", "--output", str(out)])
+    rc = g.main(["--repo", "neuron7x/bsff", "--output", str(out)])
 
     assert rc == 1, "governance must NOT verify while an admin bypass path exists"
     status = json.loads(out.read_text(encoding="utf-8"))

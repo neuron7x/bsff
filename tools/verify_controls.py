@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Run BSFF's self-falsification controls and enforce the contract, fail-closed.
 
 Negative control (no structure) must NOT return SURVIVED; positive control

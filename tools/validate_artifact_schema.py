@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Validate governed JSON artifacts against the canonical schema, fail-closed.
 
 An artifact is *governed* once it declares ``schema_version``. Governed artifacts

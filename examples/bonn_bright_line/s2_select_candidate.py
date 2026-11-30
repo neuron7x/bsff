@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """S2 selection lock (Phase I): freeze exactly ONE candidate that passed exploratory
 G1+G2 (or NONE). The lock is written before any confirmatory run; the frozen params /
 alpha / thresholds must not change afterwards."""

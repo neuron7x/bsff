@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """A verdict may never ride on a null model that did not converge.
 
 These tests pin the central anti-lie invariant: the rank-order test measures the

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """EDF / EDF+ / BDF reader and writer — pure Python, zero dependencies.
 
 The first thing a real EEG/BCI signal arrives in is almost always EDF (or its

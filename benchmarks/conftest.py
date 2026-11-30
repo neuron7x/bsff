@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Benchmark suite is opt-in: it runs only under `pytest benchmarks`.
 
 Kept out of the default test run (it is timing/throughput measurement, not a

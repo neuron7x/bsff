@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Executable NEGATIVE CONTROLS for the provenance / policy gate battery.
 
 Each gate is a fail-closed validator: it must exit non-zero (status FAIL) when fed

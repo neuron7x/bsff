@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Audit a BNCI executable lock for execution-readiness (Phase 2).
 
 Returns exactly one of: BNCI_LOCK_EXECUTABLE | BNCI_BLOCKED_LOCK_INCOMPLETE |

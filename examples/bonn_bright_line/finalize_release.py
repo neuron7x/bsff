@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Finalize the Bonn bright-line evidence artifact (Phases 7-10).
 
 Runs the aggregator, writes the S1 bundle verdict + docs/validation/BONN_STATUS.md, assembles the

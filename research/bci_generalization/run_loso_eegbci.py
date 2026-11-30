@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Real multi-subject LOSO on PhysioNet EEGMMI (eegmmidb), left-vs-right fist MI.
 
 Within-subject CV vs leave-one-subject-out, CSP+LDA. This replaces the earlier

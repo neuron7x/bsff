@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Bind the declared verification boundaries to the implementation.
 
 `docs/VERIFICATION_BOUNDARIES.md` declares where each gate could falsely PASS and

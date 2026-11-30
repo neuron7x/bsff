@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Validate that every null hypothesis is explicit and complete (fail-closed).
 
 Each entry must carry a statement, a test method, a reject condition, and a

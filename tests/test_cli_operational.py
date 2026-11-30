@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Operational CLI contract: doctor, capabilities, validate, release-check, reproduce.
 
 These commands are the reviewer-facing operational gate. Each must be runnable,

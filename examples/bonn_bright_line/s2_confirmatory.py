@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """S2 confirmatory (Phase J): run the ONE frozen candidate from the selection lock at
 confirmatory scale. Only the selected statistic family is computed (feasibility).
 n_surrogates=199 (compute-bound; 999 ~ hours on 4097-sample segments; p-res 0.005)."""

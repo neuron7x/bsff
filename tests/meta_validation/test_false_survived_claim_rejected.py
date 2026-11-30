@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Meta-validation: a SURVIVED attack reported as PASS must be rejected.
 
 Two fronts of the same lie ("an adversary got through, but we passed anyway"):

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """End-to-end demonstration: BSFF kills pseudoscientific claims, reproducibly.
 
 A fabricated "paper" makes five claims about an EEG recording — that it carries

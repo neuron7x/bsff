@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Shared helpers for the meta-validation gate.
 
 These tests validate the VALIDATION GRID ITSELF: each asserts that a known-bad

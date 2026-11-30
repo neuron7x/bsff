@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Falsify a motor-imagery decoding claim on a real BCI dataset via MOABB.
 
 This is a demonstration, not a CI gate: it requires the optional ``moabb`` stack

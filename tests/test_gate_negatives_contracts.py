@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Executable NEGATIVE CONTROLS for the contract/verification gates.
 
 Each test feeds a *known-bad* state to a gate and asserts the gate FAILS

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """S2 decision rules + frozen G1/G2 logic. Thresholds are constants here and must not
 be changed after results (see S2_SPECIFICITY_PROTOCOL.md)."""
 

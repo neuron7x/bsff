@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Generate / verify a dual-format SBOM (SPDX 2.3 + CycloneDX 1.5) for BSFF.
 
 Supply-chain trust needs a machine-readable inventory of exactly what code runs,
@@ -210,7 +210,7 @@ def generate_spdx() -> dict:
         "dataLicense": "CC0-1.0",
         "SPDXID": "SPDXRef-DOCUMENT",
         "name": f"{ROOT_PACKAGE}-{root_version}",
-        "documentNamespace": f"https://github.com/neuron7xLab/bsff/spdx/{ROOT_PACKAGE}-{root_version}",
+        "documentNamespace": f"https://github.com/neuron7x/bsff/spdx/{ROOT_PACKAGE}-{root_version}",
         "creationInfo": {
             "created": "1970-01-01T00:00:00Z",
             "creators": ["Tool: tools/generate_sbom.py", "Organization: neuron7xLab"],

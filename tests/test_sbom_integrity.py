@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """The SBOM must be complete-or-refuse: never silently drop a dependency.
 
 A supply-chain inventory that quietly skips an unparseable requirement is worse

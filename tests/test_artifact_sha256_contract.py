@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """The artifact's self-hash must be verifiable, not a decorative trust-me string.
 
 The validation artifact embeds ``artifact_sha256``. If nothing recomputes it, the

@@ -57,8 +57,8 @@
     },
     {
       "path": "reproduce.sh",
-      "sha256": "d8f4b86d8a674a29eddee797fa16e76304852824886fae5eef773ce0cb41a343",
-      "size_bytes": 3663,
+      "sha256": "98ff766e106690d04145135a46ccce5e21b8a3e67f58a822395612a875302476",
+      "size_bytes": 3660,
       "producer_command": "hand-authored reproduction entrypoint (source of truth)",
       "verified_by": [
         "tools/validate_r6_contracts.py"

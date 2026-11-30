@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->
+<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->
 <!-- GENERATED FILE — edit tools/update_adversarial_validation.py, then run it. Do not edit by hand. -->
 
 # Adversarial validation

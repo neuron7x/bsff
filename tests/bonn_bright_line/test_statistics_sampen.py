@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """SampEn statistic + lower-tail surrogate test invariants (synthetic, deterministic)."""
 
 from __future__ import annotations

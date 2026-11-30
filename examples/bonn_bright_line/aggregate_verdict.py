@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Aggregate G1 (Bonn SampEn) + G2 (AR A/B) confirmatory bundles -> honest verdict.
 
 States: BRIGHT_LINE_PASSED | BRIGHT_LINE_NOT_PASSED | BLOCKED_DATA. No others.

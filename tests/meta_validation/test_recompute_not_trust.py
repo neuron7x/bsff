@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Meta-validation: the verdict RECOMPUTES replay/offline — it never trusts the
 self-declared flags in a committed artifact (adversarial audit BYPASS-1 / BYPASS-2).
 """

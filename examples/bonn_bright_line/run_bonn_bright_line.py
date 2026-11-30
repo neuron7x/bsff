@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 #
 # BONN BRIGHT LINE — G1 positive control (real Bonn EEG, Andrzejak 2001).
 # DOI: 10.1103/PhysRevE.64.061907

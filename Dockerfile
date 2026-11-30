@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 #
 # Reproducible BSFF container. A run started from this image reproduces a verdict
 # from hash-locked inputs (see docs/BIDS_APP.md). The base tag is pinned so the

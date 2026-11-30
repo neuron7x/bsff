@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Single source of truth for ADVERSARIAL_VALIDATION.md.
 
 The adversarial-validation report must never be hand-trusted prose. This tool
@@ -193,7 +193,7 @@ def generate() -> str:
     out: list[str] = []
     w = out.append
     w("<!-- SPDX-License-Identifier: CC-BY-4.0 -->")
-    w("<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->")
+    w("<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->")
     w(
         "<!-- GENERATED FILE — edit tools/update_adversarial_validation.py, then run it. Do not edit by hand. -->"
     )

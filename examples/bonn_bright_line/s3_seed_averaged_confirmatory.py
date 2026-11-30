@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """S3 seed-averaged bright-line re-confirmatory (robust specificity gate).
 
 Pre-declared gate (docs/validation/S3_SEED_AVERAGED_PROTOCOL.md, FROZEN before run):

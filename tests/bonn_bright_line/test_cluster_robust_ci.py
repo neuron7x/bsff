@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Cluster-robust specificity gate for the Bonn S3 bright-line result.
 
 The headline G2 FPR is a *pooled* Wilson interval over 1000 trials that reuse the

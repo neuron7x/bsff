@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Verify the SBOM / provenance binding is sound and signing is configured.
 
 Signed provenance is only trustworthy if (a) the SBOM is structurally valid, (b)

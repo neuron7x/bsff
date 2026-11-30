@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Byte-determinism probe for BSFF's committed, deterministic generators.
 
 Several committed artifacts are supposed to be *byte-reproducible*: regenerating

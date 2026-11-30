@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Falsification battery for the Truth Freshness Gate in tools/validate_current_truth.py.
 
 Each negative control proves the gate is not vacuous: a stale pointer, an unreasoned

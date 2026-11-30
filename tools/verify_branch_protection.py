@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Verify the live branch ruleset against the declared required checks — honestly.
 
 Reads the GitHub ruleset for the default branch via ``gh api`` and diffs its
@@ -12,7 +12,7 @@ exists, because a bypassable gate does not actually block human (or agent) error
 Writes ``artifacts/governance_status.json`` and exits non-zero unless governance
 is fully verified.
 
-    python tools/verify_branch_protection.py --repo neuron7xLab/bsff
+    python tools/verify_branch_protection.py --repo neuron7x/bsff
 """
 
 from __future__ import annotations
@@ -131,7 +131,7 @@ def verify(repo: str) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--repo", default="neuron7xLab/bsff")
+    p.add_argument("--repo", default="neuron7x/bsff")
     p.add_argument("--output", type=Path, default=OUT)
     args = p.parse_args(argv)
     status = verify(args.repo)

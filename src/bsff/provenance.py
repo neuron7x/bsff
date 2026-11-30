@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 
 from __future__ import annotations
 
@@ -10,8 +10,8 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 
 DEFAULT_PROJECT = "BSFF: BCI Signal Falsification Framework"
-DEFAULT_AUTHOR = "Yaroslav Vasylenko / neuron7xLab"
-DEFAULT_REPOSITORY = "https://github.com/neuron7xLab/bsff"
+DEFAULT_AUTHOR = "Yaroslav Vasylenko / neuron7x"
+DEFAULT_REPOSITORY = "https://github.com/neuron7x/bsff"
 DEFAULT_CODE_LICENSE = "GPL-3.0-or-later"
 DEFAULT_DOCS_LICENSE = "CC-BY-4.0"
 

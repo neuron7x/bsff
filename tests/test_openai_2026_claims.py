@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Tests for the OpenAI-2026 claim-integrity gate (tools/validate_openai_2026_claims.py).
 
 The grid is an INTERNAL OpenAI-grade research-validation target, NOT an external

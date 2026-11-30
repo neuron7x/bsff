@@ -15,9 +15,9 @@
 
 **Independent, machine-checked falsification of BCI signal claims.**
 
-[![CI](https://img.shields.io/github/actions/workflow/status/neuron7xLab/bsff/ci.yml?branch=main&style=flat-square&label=CI&color=2d2d2d)](https://github.com/neuron7xLab/bsff/actions/workflows/ci.yml)
-[![Security](https://img.shields.io/github/actions/workflow/status/neuron7xLab/bsff/security.yml?branch=main&style=flat-square&label=security&color=2d2d2d)](https://github.com/neuron7xLab/bsff/actions/workflows/security.yml)
-[![Provenance](https://img.shields.io/github/actions/workflow/status/neuron7xLab/bsff/provenance.yml?branch=main&style=flat-square&label=provenance&color=2d2d2d)](https://github.com/neuron7xLab/bsff/actions/workflows/provenance.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/neuron7x/bsff/ci.yml?branch=main&style=flat-square&label=CI&color=2d2d2d)](https://github.com/neuron7x/bsff/actions/workflows/ci.yml)
+[![Security](https://img.shields.io/github/actions/workflow/status/neuron7x/bsff/security.yml?branch=main&style=flat-square&label=security&color=2d2d2d)](https://github.com/neuron7x/bsff/actions/workflows/security.yml)
+[![Provenance](https://img.shields.io/github/actions/workflow/status/neuron7x/bsff/provenance.yml?branch=main&style=flat-square&label=provenance&color=2d2d2d)](https://github.com/neuron7x/bsff/actions/workflows/provenance.yml)
 [![Tests](https://img.shields.io/badge/tests-see%20STATUS.md-2d6a2d?style=flat-square)](STATUS.md)
 [![Python](https://img.shields.io/badge/python-3.10%2B-2d2d2d?style=flat-square)](pyproject.toml)
 [![License](https://img.shields.io/badge/code-GPL--3.0--or--later-2d2d2d?style=flat-square)](LICENSE)
@@ -42,7 +42,7 @@ Point BSFF at *someone's* claim about a signal; it tries to refute it under a
 stated attack battery and returns a bounded, hash-stamped verdict.
 
 ```bash
-git clone https://github.com/neuron7xLab/bsff && cd bsff && pip install -e ".[stats]"
+git clone https://github.com/neuron7x/bsff && cd bsff && pip install -e ".[stats]"
 
 # A genuinely nonlinear signal survives the surrogate attack:
 bsff falsify --claim examples/falsify/claim.json --signal examples/falsify/signal_chaotic.csv --policy strict
@@ -96,7 +96,7 @@ Still not: clinical/regulatory, BNCI executed, or multi-dataset replicated. The 
 preserved as evidence.
 
 ```bash
-git clone https://github.com/neuron7xLab/bsff && cd bsff
+git clone https://github.com/neuron7x/bsff && cd bsff
 python -m pip install -e ".[dev,stats]"
 bsff evidence verify          # coherence + hashes + release gate  →  state: PASS
 bsff reproduce bonn-s2        # verify the committed S2 bright-line
@@ -207,7 +207,7 @@ conditions*. Details: [`docs/ADJUDICATION.md`](docs/ADJUDICATION.md),
 
 **Version:** `v0.4.0`  
 **State:** Phase 1 kernel + adaptive architecture + external claim/EEG adjudication + open-source security/provenance control plane  
-**Repository target:** `neuron7xLab/bsff`
+**Repository target:** `neuron7x/bsff`
 
 > The single, machine-generated source of truth for version, live test count, CLI
 > surface, available evidence paths, and known blockers is [`STATUS.md`](STATUS.md)
@@ -391,7 +391,7 @@ See `docs/ARCHITECTURE.md` and `docs/DEVELOPMENT_PACKAGE.md`.
 ## Quickstart
 
 ```bash
-git clone https://github.com/neuron7xLab/bsff
+git clone https://github.com/neuron7x/bsff
 cd bsff
 python -m venv .venv
 . .venv/bin/activate

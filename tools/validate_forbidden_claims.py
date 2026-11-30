@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Claim-safety gate (Phase 5): fail CI if any public surface makes a forbidden affirmative
 claim, or a state-contingent claim (BNCI validated / multi-dataset replicated) that the
 executed artifacts do not support.

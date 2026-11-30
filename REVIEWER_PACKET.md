@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->
+<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->
 
 # REVIEWER_PACKET
 
@@ -7,7 +7,7 @@ One document for an external reviewer. No rhetoric.
 
 ## Install
 ```bash
-git clone https://github.com/neuron7xLab/bsff && cd bsff
+git clone https://github.com/neuron7x/bsff && cd bsff
 pip install -e '.[dev]'            # core + test tooling
 pip install -e '.[moabb]'         # optional: real MOABB EEG (heavy, network)
 ```
@@ -36,7 +36,7 @@ python -m pytest tests/test_validation_corpus_v020_contract.py -q   # ground tru
 
 ## Verify the release provenance
 ```bash
-gh release download v0.4.0 --repo neuron7xLab/bsff --pattern '*.intoto.jsonl'
+gh release download v0.4.0 --repo neuron7x/bsff --pattern '*.intoto.jsonl'
 sha256sum bsff-v0.4.0.intoto.jsonl
 # expect 94b5187d11d0defefea17529c5e6f01a7f6b2732d6aa7e2936ebd4c85905f387
 ```

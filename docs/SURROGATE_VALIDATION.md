@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->
+<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->
 
 # Surrogate fidelity — does the null actually preserve what it must?
 

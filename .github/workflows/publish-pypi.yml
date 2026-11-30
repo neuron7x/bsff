@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 
 name: Publish to PyPI
 
@@ -62,7 +62,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     # One-time setup on pypi.org: register a Trusted Publisher (pending publisher)
-    # for project "bsff" -> owner neuron7xLab, repo bsff, workflow publish-pypi.yml,
+    # for project "bsff" -> owner neuron7x, repo bsff, workflow publish-pypi.yml,
     # environment pypi. No API token is stored anywhere; auth is GitHub OIDC.
     environment:
       name: pypi

@@ -1,9 +1,9 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->
+<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->
 
 # BSFF: a fail-closed falsification engine for signal and publication claims
 
-**Yaroslav Vasylenko / neuron7xLab — v0.4.0**
+**Yaroslav Vasylenko / neuron7x — v0.4.0**
 
 ## Abstract
 

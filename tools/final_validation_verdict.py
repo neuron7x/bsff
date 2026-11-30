@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Machine-derive the final OpenAI-2026 validation verdict from all gate evidence.
 
 This is the single source of truth for "is BSFF research-grade right now". It reads

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Fail-closed gate for the real-EEG (synthetic-fixture) BIDS case.
 
 Runs the committed example end-to-end and asserts, exiting 1 on any failure:

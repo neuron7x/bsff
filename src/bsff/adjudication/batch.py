@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Batch adjudication across a corpus of sources, with extraction accountability.
 
 Running BSFF against one paper is a spot check; running it against a corpus is the

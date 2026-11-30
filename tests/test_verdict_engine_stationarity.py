@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 from bsff.schemas import ClaimSpec
 from bsff.synthetic import henon_series
 from bsff.verdict_engine import evaluate_claim

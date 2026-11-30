@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->
+<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->
 
 # PR #109 Evidence Packet
 
@@ -31,7 +31,7 @@
 
 | Field | Value |
 |---|---|
-| repo | `neuron7xLab/bsff` |
+| repo | `neuron7x/bsff` |
 | pr | `109` |
 | base | `main` |
 | head_branch | `codex/failclosed-deterministic-gates` |

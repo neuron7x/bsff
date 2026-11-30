@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Gaussian transfer entropy with a directed, fail-closed surrogate test.
 
 Transfer entropy (Schreiber 2000) measures directed predictive information from a

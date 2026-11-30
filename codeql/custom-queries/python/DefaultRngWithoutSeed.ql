@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-// Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+// Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 /**
  * @name default_rng called without a seed
  * @description numpy.random.default_rng() with no seed draws from OS entropy and

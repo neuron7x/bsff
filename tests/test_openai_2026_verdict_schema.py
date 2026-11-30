@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Contract tests for schemas/openai_2026_verdict.schema.json (v2).
 
 The schema is the fail-closed evidence contract: PASS is forbidden if any required

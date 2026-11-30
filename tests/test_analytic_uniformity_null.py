@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Analytic-uniformity null — an in-repo correctness check that needs no TISEAN.
 
 Under a true linear-Gaussian null the rank-order surrogate p-value must be

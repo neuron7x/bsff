@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Contract + ground-truth validation for the v0.2.0 validation corpus.
 
 Two things are asserted. First, the committed corpus is exactly the artifact its

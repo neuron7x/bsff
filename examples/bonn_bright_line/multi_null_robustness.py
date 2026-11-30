@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Multi-null robustness gate (predeclared: docs/validation/MULTI_NULL_ROBUSTNESS_PROTOCOL.md).
 
 The null model is a researcher degree of freedom. Specificity is robust only if the seed-averaged

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Evaluation protocols and controls for BSFF-CASE-001.
 
 Each function is a falsification probe with a pre-registered expectation:

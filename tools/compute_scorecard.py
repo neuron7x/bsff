@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Compute the ACTIONS-99 scorecard from evidence — the score cannot be hand-written.
 
 99 is not a number someone types; it is the output of a function over verifiable

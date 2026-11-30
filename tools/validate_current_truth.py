@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Fail CI if any public document contradicts artifacts/release/CURRENT_TRUTH.json.
 
 Scans for STALE current-state claims (e.g. a present-tense "NOT_PASSED" or "BNCI blocked")

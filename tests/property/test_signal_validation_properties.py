@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Property gate — signal validation invariants (P1-P3).
 
 These exercise the cheap, hot validators with >= 1000 Hypothesis examples each:

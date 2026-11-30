@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Bonn bright-line pipeline (Sample-Entropy lower-tail MIAAFT test).
 
 G1: Set E (ictal) -> SURVIVED (power);  Sets A/B (healthy) -> not SURVIVED.

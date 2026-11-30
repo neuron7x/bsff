@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Meta-validation: the verdict SCHEMA must reject known-bad PASS verdicts.
 
 A verdict schema that green-lights a self-contradictory PASS (survivors present,

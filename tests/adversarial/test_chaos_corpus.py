@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Adversarial chaos corpus: one deterministic fixture per failure mode.
 
 Each corpus class is run through the pipeline and asserted against the fail-closed

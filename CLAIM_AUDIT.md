@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->
+<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->
 
 # CLAIM_AUDIT
 
@@ -29,8 +29,8 @@ three coupling defects in the first version of this audit:
 
 | # | Claim | Evidence | Command | Value / hash | Status |
 |---|-------|----------|---------|--------------|--------|
-| 1 | 22 PRs #21–#42 merged | GitHub | `gh pr list --repo neuron7xLab/bsff --state merged --json number --jq '[.[].number]\|map(select(.>=21 and .<=42))\|length'` | 22 | **VERIFIED** |
-| 2 | Release v0.4.0 exists | GitHub release | `gh release view v0.4.0 --repo neuron7xLab/bsff --json tagName` | `v0.4.0` · https://github.com/neuron7xLab/bsff/releases/tag/v0.4.0 | **VERIFIED** |
+| 1 | 22 PRs #21–#42 merged | GitHub | `gh pr list --repo neuron7x/bsff --state merged --json number --jq '[.[].number]\|map(select(.>=21 and .<=42))\|length'` | 22 | **VERIFIED** |
+| 2 | Release v0.4.0 exists | GitHub release | `gh release view v0.4.0 --repo neuron7x/bsff --json tagName` | `v0.4.0` · https://github.com/neuron7x/bsff/releases/tag/v0.4.0 | **VERIFIED** |
 | 3a | An asset `bsff-v0.4.0.intoto.jsonl` is attached to the release | release | `gh release view v0.4.0 --json assets` | present | **VERIFIED** |
 | 3b | The asset's bytes have sha256 `94b5187d…` | downloaded file | `sha256sum bsff-v0.4.0.intoto.jsonl` | `94b5187d11d0defefea17529c5e6f01a7f6b2732d6aa7e2936ebd4c85905f387` | **VERIFIED — file identity only, NOT proof of provenance validity** |
 | 3c | Asset is a structurally-valid SLSA-v0.2 in-toto statement attesting the v0.4.0 wheel+sdist | decoded DSSE | `python -c "import json,base64;b=json.load(open('bsff-v0.4.0.intoto.jsonl'));print(base64.b64decode(b['dsseEnvelope']['payload']))"` | subjects `bsff-0.4.0-*.whl` sha256 `2e355d18…`, `bsff-0.4.0.tar.gz` sha256 `0700a6ff…` | **VERIFIED** |
@@ -58,7 +58,7 @@ three coupling defects in the first version of this audit:
 ## How to re-run the whole audit
 
 ```bash
-git clone https://github.com/neuron7xLab/bsff && cd bsff
+git clone https://github.com/neuron7x/bsff && cd bsff
 pip install -e '.[dev]'
 python -m pytest tests/ --collect-only -p no:cacheprovider | grep collected   # live count → STATUS.md
 python -m pytest -q                                                            # full suite green (count in STATUS.md)

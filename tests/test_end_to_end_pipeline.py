@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """End-to-end: the whole BSFF pipeline composes into one coherent system.
 
 This is the integration proof that the parts built across the engine are not a

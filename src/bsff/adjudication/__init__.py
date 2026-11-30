@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """BSFF adjudication kernel: falsify the claims of an external source, fail-closed.
 
 Turns BSFF from a signal falsifier into a publication-claim engine. A source is

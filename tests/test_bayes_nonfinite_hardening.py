@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Regression: the Bayes-factor evidence layer must never emit a non-finite BF10.
 
 Adversarial self-audit (2026-06): jzs_bayes_factor had two non-finite escapes that

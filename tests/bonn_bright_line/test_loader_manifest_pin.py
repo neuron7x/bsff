@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """The Bonn provenance pin must be load-bearing, not decorative.
 
 ``DATASET_MANIFEST.json`` pins a per-file sha256 for every canonical segment, but

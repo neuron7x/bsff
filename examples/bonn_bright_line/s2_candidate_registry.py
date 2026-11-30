@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """S2 candidate registry: statistics + decision rules aimed at G2 specificity.
 
 A "candidate" = (statistic family, decision rule, frozen params). SampEn-family

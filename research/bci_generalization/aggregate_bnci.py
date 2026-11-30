@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Aggregate BNCI2014-001 confirmatory verdict -> BNCI_SUMMARY.json + BNCI_VERDICT.md.
 
 Pass logic (frozen): positive-control pooled SURVIVED fraction >= 0.80 AND combined

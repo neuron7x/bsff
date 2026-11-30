@@ -90,7 +90,7 @@ module = [
 ignore_missing_imports = true
 
 [project.urls]
-Homepage = "https://github.com/neuron7xLab/bsff"
-Repository = "https://github.com/neuron7xLab/bsff"
-Issues = "https://github.com/neuron7xLab/bsff/issues"
+Homepage = "https://github.com/neuron7x/bsff"
+Repository = "https://github.com/neuron7x/bsff"
+Issues = "https://github.com/neuron7x/bsff/issues"
 

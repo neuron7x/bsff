@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Generate artifacts/release/CURRENT_TRUTH.json — the single machine-readable source of
 truth for BSFF's current validation state, derived from the executed S1 + S2 artifacts.
 

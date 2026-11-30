@@ -109,7 +109,7 @@ def render_status(
     return "\n".join(
         [
             "<!-- SPDX-License-Identifier: CC-BY-4.0 -->",
-            "<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab -->",
+            "<!-- Copyright (c) 2026 Yaroslav Vasylenko / neuron7x -->",
             "<!-- GENERATED FILE -->",
             "",
             "# BSFF status register",

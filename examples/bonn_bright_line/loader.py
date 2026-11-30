@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Deterministic loader for canonical Andrzejak-2001 Bonn EEG TXT segments.
 
 Audited vs the candidate loader: per-set glob ("*.txt"), accepts 4096 OR 4097

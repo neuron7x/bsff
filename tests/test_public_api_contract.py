@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """The public API surface is frozen: a breaking change must fail CI.
 
 ``bsff.api`` is the supported integration boundary. This snapshots the exported

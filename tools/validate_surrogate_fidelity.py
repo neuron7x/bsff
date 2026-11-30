@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Validate that BSFF surrogates satisfy the defining IAAFT properties.
 
 A surrogate test is only as trustworthy as its surrogates. IAAFT/MIAAFT must, by

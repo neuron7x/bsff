@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """BSFF falsification-first BCI/EEG signal-claim kernel."""
 
 # Defined before submodule imports so `case` can read it during package init.

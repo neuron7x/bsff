@@ -8,8 +8,8 @@ Use this attribution when redistributing, discussing, evaluating, forking, packa
 
 ```text
 BSFF: BCI Signal Falsification Framework
-Author: Yaroslav Vasylenko / neuron7xLab
-Repository: https://github.com/neuron7xLab/bsff
+Author: Yaroslav Vasylenko / neuron7x
+Repository: https://github.com/neuron7x/bsff
 Code license: GPL-3.0-or-later
 Documentation/specification license: CC-BY-4.0
 Citation: CITATION.cff

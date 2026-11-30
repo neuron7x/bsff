@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Minimal R6/R7 scientific-validity contract helpers.
 
 These helpers intentionally stay dependency-free. They validate the shape of the

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Derive JSON Schema (draft 2020-12) from the BSFF dataclass contracts.
 
 ClaimSpec and VerdictJSON are frozen dataclasses, not Pydantic models, so there

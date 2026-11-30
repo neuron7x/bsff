@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Property gate — surrogate engine determinism (P4).
 
 A fixed seed must yield byte-identical surrogate diagnostics, so any evidence built

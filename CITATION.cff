@@ -7,7 +7,7 @@ authors:
   - family-names: "Vasylenko"
     given-names: "Yaroslav"
     affiliation: "neuron7xLab"
-repository-code: "https://github.com/neuron7xLab/bsff"
+repository-code: "https://github.com/neuron7x/bsff"
 license: "GPL-3.0-or-later"
 # After the first Zenodo release, add the minted concept DOI here, e.g.:
 # doi: "10.5281/zenodo.XXXXXXX"

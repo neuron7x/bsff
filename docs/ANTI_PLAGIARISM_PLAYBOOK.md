@@ -4,7 +4,7 @@
 
 ## Before publishing
 
-1. Publish the first public release from `neuron7xLab/bsff`.
+1. Publish the first public release from `neuron7x/bsff`.
 2. Create a signed/tagged release such as `v0.1.3`.
 3. Run `python tools/generate_evidence_bundle.py`.
 4. Preserve generated artifacts in the release assets.

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Mutation probe: do the tests have teeth, or just a high count?
 
 Test count measures volume, not value. This mutates decision-critical logic in the

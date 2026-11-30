@@ -9,7 +9,7 @@ BSFF publishes via **Trusted Publishing (OIDC)** — no API token is stored.
 
 ## One-time setup (pypi.org + test.pypi.org)
 Register a Trusted Publisher (pending publisher) for project `bsff`:
-owner `neuron7xLab`, repo `bsff`, workflow filename, environment (`pypi` / `testpypi`).
+owner `neuron7x`, repo `bsff`, workflow filename, environment (`pypi` / `testpypi`).
 
 ## TestPyPI (dry-run)
 Trigger: `workflow_dispatch` or push a `testpypi-v<version>` tag. Gates run before publish

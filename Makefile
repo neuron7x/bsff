@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 .PHONY: lab-99 regen lock verify verify-offline build-proof openai-2026 mission-check hostile-review ci-observability-inventory ci-observability-validate ci-observability-summary
 
 # Full local lab run — mirrors the CI test + slow-tests + build surface.

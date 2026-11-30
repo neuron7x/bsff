@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Red-Team Corpus gate: run 14 adversarial probes against the real bsff surface.
 
 Each probe builds a DETERMINISTIC adversarial input (fixed seed), states the

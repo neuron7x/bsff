@@ -3,7 +3,7 @@
 
 1. Ensure `pyproject.toml` `[project].version` is the intended version (e.g. `0.4.0`).
 2. Confirm gates locally: `bsff evidence verify` (PASS), `python tools/validate_current_truth.py`.
-3. Register the TestPyPI Trusted Publisher (one-time) for `bsff` / `neuron7xLab/bsff` /
+3. Register the TestPyPI Trusted Publisher (one-time) for `bsff` / `neuron7x/bsff` /
    `publish-testpypi.yml` / environment `testpypi`.
 4. Trigger:
    - `gh workflow run publish-testpypi.yml`, or

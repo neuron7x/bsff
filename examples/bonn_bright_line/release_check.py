@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Bonn bright-line release-check (Phase 11), fail-closed.
 
 Validates: required files exist, JSON parses, final_state is allowed, G1/G2 values

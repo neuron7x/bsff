@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Grounding gate: every load-bearing number in prose must match its artifact.
 
 A number typed into a document is text — it can drift or lie. A number that

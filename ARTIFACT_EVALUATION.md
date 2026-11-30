@@ -20,7 +20,7 @@ The artifact should let a reviewer determine:
 ## Minimal reviewer path
 
 ```bash
-git clone https://github.com/neuron7xLab/bsff
+git clone https://github.com/neuron7x/bsff
 cd bsff
 python -m pip install -e ".[dev,stats]"
 pytest tests/test_claim_registry.py tests/test_dataset_provenance.py tests/test_statistical_contract.py

@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """BSFF-CASE-001 — falsify the cross-subject generalization of motor-imagery decoding.
 
 This case package is the *barrel of the weapon* aimed at a famous, widely-repeated

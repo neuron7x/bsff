@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Generate a tiny, deterministic, BIDS-valid EEG fixture for offline demos.
 
 HONESTY NOTICE
@@ -76,7 +76,7 @@ def generate() -> Path:
         "Name": "BSFF synthetic EEG-shaped fixture (NOT a real recording)",
         "BIDSVersion": "1.9.0",
         "DatasetType": "raw",
-        "Authors": ["Yaroslav Vasylenko / neuron7xLab"],
+        "Authors": ["Yaroslav Vasylenko / neuron7x"],
         "GeneratedBy": [
             {
                 "Name": "bsff.examples.real_eeg_bids.generate_fixture",

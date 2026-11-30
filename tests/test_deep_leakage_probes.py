@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Phase-synchrony and cross-frequency-coupling leakage probes.
 
 Fixtures use band-limited noise (a wandering-phase theta), not pure sinusoids:

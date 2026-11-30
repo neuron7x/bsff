@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """The release certificate root must bind the AGGREGATE verdict, not just per-link hashes.
 
 Regression: verify_chain hashed only per-link payloads; the top-level

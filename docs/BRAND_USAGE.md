@@ -12,7 +12,7 @@ Allowed:
 
 Not allowed:
 
-- Implying official endorsement by Yaroslav Vasylenko / neuron7xLab.
+- Implying official endorsement by Yaroslav Vasylenko / neuron7x.
 - Rebranding a derivative as the original BSFF project.
 - Removing copyright, NOTICE, citation, or SPDX metadata.
 - Using the author identity or project markers to confuse users about origin.
@@ -20,5 +20,5 @@ Not allowed:
 Recommended fork naming:
 
 ```text
-<your-project-name>, derived from BSFF by Yaroslav Vasylenko / neuron7xLab.
+<your-project-name>, derived from BSFF by Yaroslav Vasylenko / neuron7x.
 ```

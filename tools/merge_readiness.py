@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Emit a stable offline merge-readiness verdict from supplied evidence inputs."""
 
 from __future__ import annotations
@@ -50,7 +50,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--head", required=True, dest="expected_head")
     parser.add_argument("--artifact-digest", required=True, dest="expected_digest")
-    parser.add_argument("--repo", default="neuron7xLab/bsff")
+    parser.add_argument("--repo", default="neuron7x/bsff")
     parser.add_argument("--pr", type=int, default=109)
     parser.add_argument("--workflows-success", type=int, default=0)
     parser.add_argument("--review-threads-unresolved", type=int, default=0)

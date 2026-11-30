@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab
+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7x
 """Adjudicate a corpus of real, citable contested claims and render the verdicts.
 
 This runs BSFF against claims that are part of the public record (astrology,
