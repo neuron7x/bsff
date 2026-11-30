@@ -1,0 +1,1670 @@
+{
+ "commits": [
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/627aa2a8fbd1da56a7671731e7159a4f02fb404c/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:07:22Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:07:29Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "feat(hermetic): hash-locked requirements + offline network guard (Phase 1)\n\n- requirements/{ci,dev,fuzz,security}.lock: fully hash-pinned dependency closures\n  (pip-compile --generate-hashes); every line carries --hash=sha256, validated to\n  resolve under `pip install --require-hashes`.\n- pyproject: add `fuzz` (Hypothesis) and `security` (pip-audit) extras for the locks.\n- tools/network_guard.py: process-wide offline guard — blocks external TCP/UDP\n  while leaving loopback + AF_UNIX open; self-check fails closed.\n- tests/conftest.py: offline by default (opt out via @pytest.mark.allow_network or\n  --allow-network; --disable-network affirms the default). Full fast suite stays\n  green (417 passed) under the guard.\n- Regenerated STATUS/MANIFEST/DEMONSTRATION for the new extras.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "a275cac9277a0ff6e734b3d07fd50e4c238d1f79",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/a275cac9277a0ff6e734b3d07fd50e4c238d1f79"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/627aa2a8fbd1da56a7671731e7159a4f02fb404c",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/627aa2a8fbd1da56a7671731e7159a4f02fb404c",
+   "node_id": "C_kwDOS_VJR9oAKDYyN2FhMmE4ZmJkMWRhNTZhNzY3MTczMWU3MTU5YTRmMDJmYjQwNGM",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/fb619d0e1b1dc4827c974eec4f3a282822a6fe64",
+     "sha": "fb619d0e1b1dc4827c974eec4f3a282822a6fe64",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/fb619d0e1b1dc4827c974eec4f3a282822a6fe64"
+    }
+   ],
+   "sha": "627aa2a8fbd1da56a7671731e7159a4f02fb404c",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/627aa2a8fbd1da56a7671731e7159a4f02fb404c"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e2769e08eca414bef6db5e59966841a6be47efb2/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:10:52Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:10:52Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "feat(hermetic): lock-integrity gate, offline wheel runtime, hermetic-ci workflow (Phase 1)\n\n- tools/validate_lockfiles.py: fail-closed gate — every requirement must be an\n  exact == pin carrying a sha256 hash; no -e/VCS/URL; ci.lock has the essentials.\n- tools/validate_wheel_runtime.py --offline: build + install the wheel with\n  --no-index/--no-deps in a system-site venv → proves it runs without any index.\n- .github/workflows/hermetic-ci.yml: dependency-lock-check, offline-unit-tests,\n  offline-adversarial-tests, wheel-offline-runtime, artifact-hash-check. Every\n  install uses --require-hashes; tests run under the offline guard.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "73fe07610c3c6eb38c232ce7560cca084ab423b7",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/73fe07610c3c6eb38c232ce7560cca084ab423b7"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/e2769e08eca414bef6db5e59966841a6be47efb2",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/e2769e08eca414bef6db5e59966841a6be47efb2",
+   "node_id": "C_kwDOS_VJR9oAKGUyNzY5ZTA4ZWNhNDE0YmVmNmRiNWU1OTk2Njg0MWE2YmU0N2VmYjI",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/627aa2a8fbd1da56a7671731e7159a4f02fb404c",
+     "sha": "627aa2a8fbd1da56a7671731e7159a4f02fb404c",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/627aa2a8fbd1da56a7671731e7159a4f02fb404c"
+    }
+   ],
+   "sha": "e2769e08eca414bef6db5e59966841a6be47efb2",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e2769e08eca414bef6db5e59966841a6be47efb2"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/218ec7b071d46f4c14069bd63371f8094aa5bc06/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:15:28Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:15:28Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "feat(provenance): dual-format SBOM (SPDX+CycloneDX) + signed-provenance workflow (Phase 2)\n\n- tools/generate_sbom.py: now emits BOTH SPDX 2.3 and CycloneDX 1.5 into\n  artifacts/sbom/ with a bsff.sbom.sha256 binding manifest; deterministic\n  (sorted, fixed namespace/timestamp). Legacy --output and --check preserved.\n- tools/validate_provenance.py: fail-closed binding gate — SBOM structure valid,\n  sha256 manifest matches bytes, and the provenance workflow is configured to mint\n  a keyless Sigstore attestation (id-token/attestations/attest-build-provenance).\n- .github/workflows/provenance-sbom.yml: build wheel+sdist, dual SBOM, subject\n  hashing, and Sigstore-backed build-provenance attestation (on push/release).\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "84bfc40715536b200a6745c324de2d8ff9b78b2b",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/84bfc40715536b200a6745c324de2d8ff9b78b2b"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/218ec7b071d46f4c14069bd63371f8094aa5bc06",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/218ec7b071d46f4c14069bd63371f8094aa5bc06",
+   "node_id": "C_kwDOS_VJR9oAKDIxOGVjN2IwNzFkNDZmNGMxNDA2OWJkNjMzNzFmODA5NGFhNWJjMDY",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/e2769e08eca414bef6db5e59966841a6be47efb2",
+     "sha": "e2769e08eca414bef6db5e59966841a6be47efb2",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e2769e08eca414bef6db5e59966841a6be47efb2"
+    }
+   ],
+   "sha": "218ec7b071d46f4c14069bd63371f8094aa5bc06",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/218ec7b071d46f4c14069bd63371f8094aa5bc06"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/c1bf8bbe96446d53db3630e7e8ce9b4ab694e5cd/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:23:22Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:23:22Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "feat(adversarial): property tests, fuzz harnesses, chaos corpus (Phase 4)\n\n- tests/property/ (P1-P8): NaN/Inf never reaches a verdict, short signals fail\n  closed, shape normalization deterministic, fixed-seed diagnostics identical,\n  nonconverged null can't promote, fatal leakage blocks promotion, ClaimSpec\n  schema round-trip, evidence hash content-sensitive. >=1000 examples on the\n  cheap validators; fewer on the costly pipeline (exact invariants, not stats).\n- fuzz/: deterministic harnesses for signal inputs, verdict JSON, and policy\n  profiles (--max-runs/--seed). 5000-run smoke is crash-free; any crasher is\n  stored under fuzz/corpus/regressions/ and fails the run.\n- tests/adversarial/test_chaos_corpus.py: 14 fail-mode classes (constant, white\n  noise, AR(1), random walk, step-regime, Hénon, short, large-amplitude, NaN,\n  Inf, dimension-poison, leakage, nonconverged) → artifacts/adversarial/\n  corpus_matrix.json. 14/14: nulls never SURVIVE, poisons raise, positive control\n  survives only converged.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "1c755af0e85a9ceea13c4024d22a4e6a4b951688",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/1c755af0e85a9ceea13c4024d22a4e6a4b951688"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/c1bf8bbe96446d53db3630e7e8ce9b4ab694e5cd",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/c1bf8bbe96446d53db3630e7e8ce9b4ab694e5cd",
+   "node_id": "C_kwDOS_VJR9oAKGMxYmY4YmJlOTY0NDZkNTNkYjM2MzBlN2U4Y2U5YjRhYjY5NGU1Y2Q",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/218ec7b071d46f4c14069bd63371f8094aa5bc06",
+     "sha": "218ec7b071d46f4c14069bd63371f8094aa5bc06",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/218ec7b071d46f4c14069bd63371f8094aa5bc06"
+    }
+   ],
+   "sha": "c1bf8bbe96446d53db3630e7e8ce9b4ab694e5cd",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/c1bf8bbe96446d53db3630e7e8ce9b4ab694e5cd"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/df1fb8e62ad85321dd5de5357790a9839108f7a6/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:27:42Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:27:42Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "feat(mutation): 8-mutant kill gate at 100% + report validator + workflow (Phase 3)\n\n- tools/mutation_kill_gate.py: extended MUT-001..004 to the full eight critical\n  mutants — adds stationarity fatality (MUT-003), NaN/Inf gate (MUT-006), evidence\n  contract hash removal (MUT-007), and schema-drift acceptance (MUT-008). Report\n  now carries a machine \"verdict\". --strict/--report aliases added. Score 8/8.\n- tools/validate_mutation_report.py: fail-closed — requires >=8 mutants, all\n  killed, no survivors, score 1.0, verdict PASS.\n- .github/workflows/mutation-kill.yml: hermetic (--require-hashes) mutation gate\n  that blocks the PR on any survivor.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "89d6646184b4944ca333bb397780e2ea63cd4218",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/89d6646184b4944ca333bb397780e2ea63cd4218"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/df1fb8e62ad85321dd5de5357790a9839108f7a6",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/df1fb8e62ad85321dd5de5357790a9839108f7a6",
+   "node_id": "C_kwDOS_VJR9oAKGRmMWZiOGU2MmFkODUzMjFkZDVkZTUzNTc3OTBhOTgzOTEwOGY3YTY",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/c1bf8bbe96446d53db3630e7e8ce9b4ab694e5cd",
+     "sha": "c1bf8bbe96446d53db3630e7e8ce9b4ab694e5cd",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/c1bf8bbe96446d53db3630e7e8ce9b4ab694e5cd"
+    }
+   ],
+   "sha": "df1fb8e62ad85321dd5de5357790a9839108f7a6",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/df1fb8e62ad85321dd5de5357790a9839108f7a6"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/afa14b7459971f0f063ac6e9ced940d34b5b5e4a/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:35:24Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:35:24Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "feat(degradation): calibration-normalized benchmarks + statistical power profile (Phase 5)\n\n- benchmarks/: pytest-benchmark wall-time + tracemalloc peak-memory for pipeline,\n  surrogate engine, and schema IO, plus a fixed calibration workload.\n- tools/compare_benchmark_baseline.py: degradation gate — normalizes every time by\n  the calibration time (cancels machine speed), flags >15% ratio or memory drift.\n- artifacts/benchmarks/baseline.json: minimal gated baseline (name/stats/memory).\n- tools/statistical_power_profile.py: deterministic Monte-Carlo OC — measured\n  null FPR=0.025, detection=1.0, convergence=1.0, seed-stable, MDE curve.\n- tools/validate_power_profile.py: fail-closed — FPR>0.05 / convergence<0.95 /\n  seed-instability block; sub-threshold detection demotes to UNSUPPORTED.\n- .github/workflows/degradation-statistics.yml: hermetic benchmark + power gate.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "764f21e022641f9b77faf980bb6437ae68f85ecd",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/764f21e022641f9b77faf980bb6437ae68f85ecd"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/afa14b7459971f0f063ac6e9ced940d34b5b5e4a",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/afa14b7459971f0f063ac6e9ced940d34b5b5e4a",
+   "node_id": "C_kwDOS_VJR9oAKGFmYTE0Yjc0NTk5NzFmMGYwNjNhYzZlOWNlZDk0MGQzNGI1YjVlNGE",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/df1fb8e62ad85321dd5de5357790a9839108f7a6",
+     "sha": "df1fb8e62ad85321dd5de5357790a9839108f7a6",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/df1fb8e62ad85321dd5de5357790a9839108f7a6"
+    }
+   ],
+   "sha": "afa14b7459971f0f063ac6e9ced940d34b5b5e4a",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/afa14b7459971f0f063ac6e9ced940d34b5b5e4a"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e84b57f13530be58faf1949bd55f6892c393a8f6/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:41:49Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:41:49Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "feat(api): stable bsff.api facade + API/CLI contract tests + contributor surface (Phase 6)\n\n- src/bsff/api.py: supported integration surface — evaluate_claim_pipeline,\n  rank_order_surrogate_test, miaaft_surrogate, validate_verdict_json,\n  load_policy_profile, generate_evidence_manifest. Docstrings, type hints, examples.\n- tests/test_public_api_contract.py: frozen exported names + parameter snapshots;\n  every export callable, documented, return-annotated; functional smoke; doc sync.\n- tests/test_cli_contract.py: --help lists subcommands, deterministic exit codes,\n  schema-shaped JSON, unknown command fails closed, CLI_CONTRACT.md completeness.\n- docs/API_CONTRACT.md, VALIDATION_PROTOCOL.md, DEVELOPMENT.md.\n- issue templates: scientific_validity_issue, adversarial_counterexample; PR\n  templates require mutation report, power profile, SBOM hashes, API/limitations.\n- pipeline.evaluate_claim_pipeline gains a docstring (caught by the API contract).\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "60408fc98633293e78c7917a0689f71b82c40dd8",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/60408fc98633293e78c7917a0689f71b82c40dd8"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/e84b57f13530be58faf1949bd55f6892c393a8f6",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/e84b57f13530be58faf1949bd55f6892c393a8f6",
+   "node_id": "C_kwDOS_VJR9oAKGU4NGI1N2YxMzUzMGJlNThmYWYxOTQ5YmQ1NWY2ODkyYzM5M2E4ZjY",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/afa14b7459971f0f063ac6e9ced940d34b5b5e4a",
+     "sha": "afa14b7459971f0f063ac6e9ced940d34b5b5e4a",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/afa14b7459971f0f063ac6e9ced940d34b5b5e4a"
+    }
+   ],
+   "sha": "e84b57f13530be58faf1949bd55f6892c393a8f6",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e84b57f13530be58faf1949bd55f6892c393a8f6"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/9e9f6c9d24d19747e047211cd9ccd69cc2762518/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:47:30Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:47:30Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "feat(grid): unified OpenAI-2026 validation grid + final verdict + Makefile (Phase 7-8)\n\n- tools/final_validation_verdict.py: machine-derives the consolidated verdict over\n  all gate evidence (hermetic, SBOM, provenance, mutation 8/8, fuzz/property/chaos,\n  statistical power, degradation, API/CLI, bus-factor). FAIL on any missing report,\n  failed sub-gate, surviving mutant, underpowered profile, or unverifiable binding.\n  Local run: PASS, blocking_failures [].\n- .github/workflows/openai-2026-validation-grid.yml: 13 jobs (01-lock-integrity ..\n  13-final-verdict), each hash-pinned + offline; final-verdict needs all twelve.\n- Makefile: lock / verify / verify-offline / build-proof / openai-2026 targets so\n  `make openai-2026` reproduces the grid locally.\n- Regenerated ADVERSARIAL_VALIDATION.md for the 8-mutant table.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "b3c521c13dad614e221f2023e0acba922347f042",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/b3c521c13dad614e221f2023e0acba922347f042"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/9e9f6c9d24d19747e047211cd9ccd69cc2762518",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/9e9f6c9d24d19747e047211cd9ccd69cc2762518",
+   "node_id": "C_kwDOS_VJR9oAKDllOWY2YzlkMjRkMTk3NDdlMDQ3MjExY2Q5Y2NkNjljYzI3NjI1MTg",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/e84b57f13530be58faf1949bd55f6892c393a8f6",
+     "sha": "e84b57f13530be58faf1949bd55f6892c393a8f6",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e84b57f13530be58faf1949bd55f6892c393a8f6"
+    }
+   ],
+   "sha": "9e9f6c9d24d19747e047211cd9ccd69cc2762518",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/9e9f6c9d24d19747e047211cd9ccd69cc2762518"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/33e07bfef75bb6d46616e5ede1aca74726c811b5/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T07:56:49Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T07:56:49Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "fix(degradation,lock): cross-machine time threshold + refresh uv.lock for new extras\n\n- compare_benchmark_baseline.py: wall-time gate catches algorithmic regressions\n  (>=2x normalized) instead of cross-machine micro-jitter; peak memory (machine-\n  independent tracemalloc bytes) stays tight at +15%. CI runners legitimately drift\n  tens of percent on FFT-vs-Python-loop mixes even after calibration normalization.\n- uv.lock: regenerated after adding the fuzz/security extras + pytest-benchmark so\n  `uv sync --locked` (release-dry-run) resolves again.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "f8d57250fdc1b0cf1d6ffb37619f37ec8e193354",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/f8d57250fdc1b0cf1d6ffb37619f37ec8e193354"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/33e07bfef75bb6d46616e5ede1aca74726c811b5",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/33e07bfef75bb6d46616e5ede1aca74726c811b5",
+   "node_id": "C_kwDOS_VJR9oAKDMzZTA3YmZlZjc1YmI2ZDQ2NjE2ZTVlZGUxYWNhNzQ3MjZjODExYjU",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/9e9f6c9d24d19747e047211cd9ccd69cc2762518",
+     "sha": "9e9f6c9d24d19747e047211cd9ccd69cc2762518",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/9e9f6c9d24d19747e047211cd9ccd69cc2762518"
+    }
+   ],
+   "sha": "33e07bfef75bb6d46616e5ede1aca74726c811b5",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/33e07bfef75bb6d46616e5ede1aca74726c811b5"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e68f117901b2ca9ecde4bfef16575be5da4e64f5/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T08:00:16Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T08:00:16Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "fix(degradation): skip wall-time gate for sub-500us micro-benchmarks\n\nA sub-millisecond operation (schema build, hash) is faster than the measurement\nnoise floor, so its calibration-normalized time ratio swings >100% from jitter\nalone (claim_spec_schema flaked at +107% on a CI runner). Gate wall-time only on\nthe substantive ms-scale ops (pipeline, surrogate, rank-order); micro-ops keep the\nmachine-independent peak-memory bound. No real signal lost.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "b05006edeae70ede5a024ea8fdb666b42b2beb27",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/b05006edeae70ede5a024ea8fdb666b42b2beb27"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/e68f117901b2ca9ecde4bfef16575be5da4e64f5",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/e68f117901b2ca9ecde4bfef16575be5da4e64f5",
+   "node_id": "C_kwDOS_VJR9oAKGU2OGYxMTc5MDFiMmNhOWVjZGU0YmZlZjE2NTc1YmU1ZGE0ZTY0ZjU",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/33e07bfef75bb6d46616e5ede1aca74726c811b5",
+     "sha": "33e07bfef75bb6d46616e5ede1aca74726c811b5",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/33e07bfef75bb6d46616e5ede1aca74726c811b5"
+    }
+   ],
+   "sha": "e68f117901b2ca9ecde4bfef16575be5da4e64f5",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e68f117901b2ca9ecde4bfef16575be5da4e64f5"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/f75dd8902e5a278157a2e02b2316806cf11c656a/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T08:18:41Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T08:18:41Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "harden(verdict): make the consolidated gate mechanically fail-closed + adversarial meta-test\n\nFirst-principles tightening of the single PASS/FAIL roll-up so a local PASS is\nmechanically honest, not a file-existence proxy:\n- _api_cli_contract: actually import bsff.api and verify the frozen __all__ surface\n  is present and callable (not just that api.py exists).\n- _mutation: cross-check the report's mutant_ids against the LIVE mutant set, so a\n  stale report cannot certify code whose mutant set changed.\n- _fuzz_property_chaos: require corpus completeness (>=14 classes), not just passed==total.\n- _degradation: require a structurally valid baseline (>=4 benchmarks with stats).\n\ntests/test_final_verdict_gate.py: adversarially tampers each evidence input\n(survivor, stale report, missing report, corpus violation, truncated corpus,\nunderpowered profile, malformed baseline) and asserts the gate flags it; pins the\nreal-evidence PASS as a regression guard. The final gate now has teeth.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "3d0c789ab4ed0612916736c48059904b18519f8a",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/3d0c789ab4ed0612916736c48059904b18519f8a"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/f75dd8902e5a278157a2e02b2316806cf11c656a",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/f75dd8902e5a278157a2e02b2316806cf11c656a",
+   "node_id": "C_kwDOS_VJR9oAKGY3NWRkODkwMmU1YTI3ODE1N2EyZTAyYjIzMTY4MDZjZjExYzY1NmE",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/e68f117901b2ca9ecde4bfef16575be5da4e64f5",
+     "sha": "e68f117901b2ca9ecde4bfef16575be5da4e64f5",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/e68f117901b2ca9ecde4bfef16575be5da4e64f5"
+    }
+   ],
+   "sha": "f75dd8902e5a278157a2e02b2316806cf11c656a",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/f75dd8902e5a278157a2e02b2316806cf11c656a"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/7348055d0c37a15c4d4bfe02e8f8dbbd29dbdfbe/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T08:38:37Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T08:38:37Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "fix(instrument)+gate(integrity): repair non-adaptive test-count + autonomous suite-integrity calibrator\n\nAudit, not inflation: take the existing surface to a self-policing standard.\n\n- tools/update_status.py: collect_test_count anchored on the END-OF-RUN summary\n  (\"N tests collected in Xs\") instead of the first bare \"N tests collected\", which\n  false-matched a test-id LITERAL in the markdown count-literal fixtures and froze\n  the count at a wrong, non-adaptive 389/386. Now reports the real live count (462).\n- tests/test_suite_integrity.py: autonomous calibrator that falsifies the suite's\n  own integrity, deterministically + offline — no vacuous test (AST: every test_*\n  asserts directly, via raise, an assert-/check-/validate-named call, or a same-file\n  helper), no swallowed CI failure (continue-on-error / `|| true`), no skip/xfail,\n  the count instrument matches an independent measurement (regression-locks the fix\n  above), and the critical verdict/engine/API surface is referenced by tests.\n- Regenerated STATUS/MANIFEST/DEMONSTRATION at the true count.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "5f35b70d4989ce6332009b7b12d9874bb9071421",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/5f35b70d4989ce6332009b7b12d9874bb9071421"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/7348055d0c37a15c4d4bfe02e8f8dbbd29dbdfbe",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/7348055d0c37a15c4d4bfe02e8f8dbbd29dbdfbe",
+   "node_id": "C_kwDOS_VJR9oAKDczNDgwNTVkMGMzN2ExNWM0ZDRiZmUwMmU4ZjhkYmJkMjlkYmRmYmU",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/f75dd8902e5a278157a2e02b2316806cf11c656a",
+     "sha": "f75dd8902e5a278157a2e02b2316806cf11c656a",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/f75dd8902e5a278157a2e02b2316806cf11c656a"
+    }
+   ],
+   "sha": "7348055d0c37a15c4d4bfe02e8f8dbbd29dbdfbe",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/7348055d0c37a15c4d4bfe02e8f8dbbd29dbdfbe"
+  },
+  {
+   "author": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/commits/a968de3764850d10da62ecc6e78ec4e25d27e8d2/comments",
+   "commit": {
+    "author": {
+     "date": "2026-06-23T12:20:52Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "comment_count": 0,
+    "committer": {
+     "date": "2026-06-23T12:20:52Z",
+     "email": "neuron7x@gmail.com",
+     "name": "Yaroslav Vasylenko"
+    },
+    "message": "fix(integrity): eliminate information degradations + prove inference-readiness fixpoint\n\nNo silent loss, no undetected drift — reference-grade evidence integrity.\n\n- generate_sbom: a Requires-Dist line that does not parse now FAILS CLOSED\n  (InvalidRequirement -> SystemExit) instead of being silently dropped; an\n  incomplete SBOM that looks complete is a supply-chain integrity defect.\n  Proven by tests/test_sbom_integrity.py (the guard fires; honest closure validates).\n- regenerate.py: ADVERSARIAL_VALIDATION.md added to the fixpoint DAG, closing a\n  no-drift coverage gap. `regenerate.py --check` now proves 7 generators at fixpoint\n  = zero source->artifact drift (the inference-readiness proof).\n- Count instrument already repaired (adaptive 464); docs regenerated at fixpoint.\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+    "tree": {
+     "sha": "c12f86c62196937d9cfae3a6432e29be7bc14408",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees/c12f86c62196937d9cfae3a6432e29be7bc14408"
+    },
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits/a968de3764850d10da62ecc6e78ec4e25d27e8d2",
+    "verification": {
+     "payload": null,
+     "reason": "unsigned",
+     "signature": null,
+     "verified": false,
+     "verified_at": null
+    }
+   },
+   "committer": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   },
+   "html_url": "https://github.com/neuron7xLab/bsff/commit/a968de3764850d10da62ecc6e78ec4e25d27e8d2",
+   "node_id": "C_kwDOS_VJR9oAKGE5NjhkZTM3NjQ4NTBkMTBkYTYyZWNjNmU3OGVjNGUyNWQyN2U4ZDI",
+   "parents": [
+    {
+     "html_url": "https://github.com/neuron7xLab/bsff/commit/7348055d0c37a15c4d4bfe02e8f8dbbd29dbdfbe",
+     "sha": "7348055d0c37a15c4d4bfe02e8f8dbbd29dbdfbe",
+     "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/7348055d0c37a15c4d4bfe02e8f8dbbd29dbdfbe"
+    }
+   ],
+   "sha": "a968de3764850d10da62ecc6e78ec4e25d27e8d2",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/commits/a968de3764850d10da62ecc6e78ec4e25d27e8d2"
+  }
+ ],
+ "issue_comments": [
+  {
+   "author_association": "NONE",
+   "body": "You have reached your Codex usage limits for code reviews. You can see your limits in the [Codex usage dashboard](https://chatgpt.com/codex/cloud/settings/usage).",
+   "created_at": "2026-06-23T07:53:26Z",
+   "html_url": "https://github.com/neuron7xLab/bsff/pull/73#issuecomment-4776954240",
+   "id": 4776954240,
+   "issue_url": "https://api.github.com/repos/neuron7xLab/bsff/issues/73",
+   "minimized": null,
+   "node_id": "IC_kwDOS_VJR88AAAABHLqJgA",
+   "performed_via_github_app": {
+    "client_id": "Iv23liVemv8A9if9v0F2",
+    "created_at": "2025-02-14T01:37:05Z",
+    "description": "Bring ChatGPT and Codex to your GitHub repositories.",
+    "events": [
+     "check_run",
+     "check_suite",
+     "commit_comment",
+     "issues",
+     "issue_comment",
+     "pull_request",
+     "pull_request_review",
+     "pull_request_review_comment",
+     "pull_request_review_thread",
+     "repository",
+     "status",
+     "sub_issues"
+    ],
+    "external_url": "https://www.chatgpt.com",
+    "html_url": "https://github.com/apps/chatgpt-codex-connector",
+    "id": 1144995,
+    "name": "ChatGPT Codex Connector",
+    "node_id": "A_kwHOAOQ6Gs4AEXij",
+    "owner": {
+     "avatar_url": "https://avatars.githubusercontent.com/u/14957082?v=4",
+     "events_url": "https://api.github.com/users/openai/events{/privacy}",
+     "followers_url": "https://api.github.com/users/openai/followers",
+     "following_url": "https://api.github.com/users/openai/following{/other_user}",
+     "gists_url": "https://api.github.com/users/openai/gists{/gist_id}",
+     "gravatar_id": "",
+     "html_url": "https://github.com/openai",
+     "id": 14957082,
+     "login": "openai",
+     "node_id": "MDEyOk9yZ2FuaXphdGlvbjE0OTU3MDgy",
+     "organizations_url": "https://api.github.com/users/openai/orgs",
+     "received_events_url": "https://api.github.com/users/openai/received_events",
+     "repos_url": "https://api.github.com/users/openai/repos",
+     "site_admin": false,
+     "starred_url": "https://api.github.com/users/openai/starred{/owner}{/repo}",
+     "subscriptions_url": "https://api.github.com/users/openai/subscriptions",
+     "type": "Organization",
+     "url": "https://api.github.com/users/openai",
+     "user_view_type": "public"
+    },
+    "permissions": {
+     "actions": "write",
+     "checks": "read",
+     "contents": "write",
+     "emails": "read",
+     "issues": "write",
+     "metadata": "read",
+     "pull_requests": "write",
+     "statuses": "read",
+     "workflows": "write"
+    },
+    "slug": "chatgpt-codex-connector",
+    "updated_at": "2026-09-23T18:52:59Z"
+   },
+   "reactions": {
+    "+1": 0,
+    "-1": 0,
+    "confused": 0,
+    "eyes": 0,
+    "heart": 0,
+    "hooray": 0,
+    "laugh": 0,
+    "rocket": 0,
+    "total_count": 0,
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/issues/comments/4776954240/reactions"
+   },
+   "updated_at": "2026-06-23T07:53:26Z",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/issues/comments/4776954240",
+   "user": {
+    "avatar_url": "https://avatars.githubusercontent.com/in/1144995?v=4",
+    "events_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/events{/privacy}",
+    "followers_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/followers",
+    "following_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/following{/other_user}",
+    "gists_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/apps/chatgpt-codex-connector",
+    "id": 199175422,
+    "login": "chatgpt-codex-connector[bot]",
+    "node_id": "BOT_kgDOC98s_g",
+    "organizations_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/orgs",
+    "received_events_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/received_events",
+    "repos_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D/subscriptions",
+    "type": "Bot",
+    "url": "https://api.github.com/users/chatgpt-codex-connector%5Bbot%5D",
+    "user_view_type": "public"
+   }
+  }
+ ],
+ "pull": {
+  "_links": {
+   "comments": {
+    "href": "https://api.github.com/repos/neuron7xLab/bsff/issues/73/comments"
+   },
+   "commits": {
+    "href": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73/commits"
+   },
+   "html": {
+    "href": "https://github.com/neuron7xLab/bsff/pull/73"
+   },
+   "issue": {
+    "href": "https://api.github.com/repos/neuron7xLab/bsff/issues/73"
+   },
+   "review_comment": {
+    "href": "https://api.github.com/repos/neuron7xLab/bsff/pulls/comments{/number}"
+   },
+   "review_comments": {
+    "href": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73/comments"
+   },
+   "self": {
+    "href": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73"
+   },
+   "statuses": {
+    "href": "https://api.github.com/repos/neuron7xLab/bsff/statuses/a968de3764850d10da62ecc6e78ec4e25d27e8d2"
+   }
+  },
+  "active_lock_reason": null,
+  "assignee": null,
+  "assignees": [],
+  "author_association": "OWNER",
+  "auto_merge": null,
+  "base": {
+   "label": "neuron7xLab:main",
+   "ref": "main",
+   "repo": {
+    "allow_forking": true,
+    "archive_url": "https://api.github.com/repos/neuron7xLab/bsff/{archive_format}{/ref}",
+    "archived": false,
+    "assignees_url": "https://api.github.com/repos/neuron7xLab/bsff/assignees{/user}",
+    "blobs_url": "https://api.github.com/repos/neuron7xLab/bsff/git/blobs{/sha}",
+    "branches_url": "https://api.github.com/repos/neuron7xLab/bsff/branches{/branch}",
+    "clone_url": "https://github.com/neuron7xLab/bsff.git",
+    "collaborators_url": "https://api.github.com/repos/neuron7xLab/bsff/collaborators{/collaborator}",
+    "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/comments{/number}",
+    "commits_url": "https://api.github.com/repos/neuron7xLab/bsff/commits{/sha}",
+    "compare_url": "https://api.github.com/repos/neuron7xLab/bsff/compare/{base}...{head}",
+    "contents_url": "https://api.github.com/repos/neuron7xLab/bsff/contents/{+path}",
+    "contributors_url": "https://api.github.com/repos/neuron7xLab/bsff/contributors",
+    "created_at": "2026-06-19T12:45:22Z",
+    "default_branch": "main",
+    "deployments_url": "https://api.github.com/repos/neuron7xLab/bsff/deployments",
+    "description": "The falsification gate for neural-decoding claims — a deterministic, fail-closed CI step that returns a provenance-bound verdict (SURVIVED/REFUTED/UNSUPPORTED/QUARANTINED) for a BCI/EEG signal claim. It does not trust. It tests.",
+    "disabled": false,
+    "downloads_url": "https://api.github.com/repos/neuron7xLab/bsff/downloads",
+    "events_url": "https://api.github.com/repos/neuron7xLab/bsff/events",
+    "fork": false,
+    "forks": 0,
+    "forks_count": 0,
+    "forks_url": "https://api.github.com/repos/neuron7xLab/bsff/forks",
+    "full_name": "neuron7xLab/bsff",
+    "git_commits_url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits{/sha}",
+    "git_refs_url": "https://api.github.com/repos/neuron7xLab/bsff/git/refs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/neuron7xLab/bsff/git/tags{/sha}",
+    "git_url": "git://github.com/neuron7xLab/bsff.git",
+    "has_discussions": false,
+    "has_downloads": false,
+    "has_issues": true,
+    "has_pages": false,
+    "has_projects": true,
+    "has_pull_requests": true,
+    "has_wiki": true,
+    "homepage": null,
+    "hooks_url": "https://api.github.com/repos/neuron7xLab/bsff/hooks",
+    "html_url": "https://github.com/neuron7xLab/bsff",
+    "id": 1274366279,
+    "is_template": false,
+    "issue_comment_url": "https://api.github.com/repos/neuron7xLab/bsff/issues/comments{/number}",
+    "issue_events_url": "https://api.github.com/repos/neuron7xLab/bsff/issues/events{/number}",
+    "issues_url": "https://api.github.com/repos/neuron7xLab/bsff/issues{/number}",
+    "keys_url": "https://api.github.com/repos/neuron7xLab/bsff/keys{/key_id}",
+    "labels_url": "https://api.github.com/repos/neuron7xLab/bsff/labels{/name}",
+    "language": "Python",
+    "languages_url": "https://api.github.com/repos/neuron7xLab/bsff/languages",
+    "license": {
+     "key": "gpl-3.0",
+     "name": "GNU General Public License v3.0",
+     "node_id": "MDc6TGljZW5zZTk=",
+     "spdx_id": "GPL-3.0",
+     "url": "https://api.github.com/licenses/gpl-3.0"
+    },
+    "merges_url": "https://api.github.com/repos/neuron7xLab/bsff/merges",
+    "milestones_url": "https://api.github.com/repos/neuron7xLab/bsff/milestones{/number}",
+    "mirror_url": null,
+    "name": "bsff",
+    "node_id": "R_kgDOS_VJRw",
+    "notifications_url": "https://api.github.com/repos/neuron7xLab/bsff/notifications{?since,all,participating}",
+    "open_issues": 2,
+    "open_issues_count": 2,
+    "owner": {
+     "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+     "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+     "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+     "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+     "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+     "gravatar_id": "",
+     "html_url": "https://github.com/neuron7xLab",
+     "id": 226363063,
+     "login": "neuron7xLab",
+     "node_id": "U_kgDODX4Gtw",
+     "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+     "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+     "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+     "site_admin": false,
+     "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+     "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+     "type": "User",
+     "url": "https://api.github.com/users/neuron7xLab",
+     "user_view_type": "public"
+    },
+    "private": false,
+    "pull_request_creation_policy": "all",
+    "pulls_url": "https://api.github.com/repos/neuron7xLab/bsff/pulls{/number}",
+    "pushed_at": "2026-10-06T03:57:49Z",
+    "releases_url": "https://api.github.com/repos/neuron7xLab/bsff/releases{/id}",
+    "size": 27330,
+    "ssh_url": "git@github.com:neuron7xLab/bsff.git",
+    "stargazers_count": 0,
+    "stargazers_url": "https://api.github.com/repos/neuron7xLab/bsff/stargazers",
+    "statuses_url": "https://api.github.com/repos/neuron7xLab/bsff/statuses/{sha}",
+    "subscribers_url": "https://api.github.com/repos/neuron7xLab/bsff/subscribers",
+    "subscription_url": "https://api.github.com/repos/neuron7xLab/bsff/subscription",
+    "svn_url": "https://github.com/neuron7xLab/bsff",
+    "tags_url": "https://api.github.com/repos/neuron7xLab/bsff/tags",
+    "teams_url": "https://api.github.com/repos/neuron7xLab/bsff/teams",
+    "topics": [
+     "bci",
+     "claim-verification",
+     "eeg",
+     "fail-closed",
+     "falsification",
+     "leakage-detection",
+     "neurotechnology",
+     "open-science",
+     "provenance",
+     "reproducibility",
+     "surrogate-testing",
+     "transfer-entropy"
+    ],
+    "trees_url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees{/sha}",
+    "updated_at": "2026-07-01T20:17:29Z",
+    "url": "https://api.github.com/repos/neuron7xLab/bsff",
+    "visibility": "public",
+    "watchers": 0,
+    "watchers_count": 0,
+    "web_commit_signoff_required": false
+   },
+   "sha": "fb619d0e1b1dc4827c974eec4f3a282822a6fe64",
+   "user": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   }
+  },
+  "body": "## What was hardened\n\nConverts BSFF from a green-CI repository into machine-verifiable, research-grade falsification infrastructure. Eight phases, each fail-closed and deterministic, consolidated by a machine-derived final verdict.\n\n**Local final verdict (`tools/final_validation_verdict.py`): `PASS`, `blocking_failures: []`.**\n\n| Dimension | Gate | Result |\n|---|---|---|\n| Hermetic CI | `requirements/*.lock` (hash-pinned) + `validate_lockfiles.py` + offline guard | 144 pinned+hashed reqs; 437 tests pass offline |\n| Signed provenance + SBOM | `provenance-sbom.yml` (Sigstore attest) + dual SPDX/CycloneDX + `validate_provenance.py` | binding verified |\n| Mutation score | `mutation_kill_gate.py` (MUT-001..008) | **8/8 killed, score 1.0** |\n| Property / fuzz / chaos | `tests/property` (P1-P8, ≥1000 ex), `fuzz/` (5000-run), `tests/adversarial` corpus | 14/14 corpus, 0 crashers |\n| Statistical power | `statistical_power_profile.py` + `validate_power_profile.py` | FPR=0.025, detection=1.0, convergence=1.0 |\n| Degradation | calibration-normalized `compare_benchmark_baseline.py` | within 15% |\n| Wheel runtime | `validate_wheel_runtime.py --offline` | runs `--no-index/--no-deps` |\n| API / CLI contract | frozen signature + CLI snapshot tests | green |\n| Bus factor | `api.py`, API/VALIDATION/DEVELOPMENT docs, issue templates | present |\n\n## Eight killed mutants (8/8)\n\n| Mutant | Target | Behaviour it breaks |\n|---|---|---|\n| MUT-001 | pipeline | nonconverged null must demote to UNSUPPORTED |\n| MUT-002 | stages | flagged leakage must REFUTE |\n| MUT-003 | stages | nonstationary (fail_closed) must REFUTE before surrogates |\n| MUT-004 | surrogate_engine | rank-order rejection requires p ≤ alpha |\n| MUT-005 | pipeline | uncorroborated rejection (BF10 < threshold) must not promote |\n| MUT-006 | surrogate_engine | NaN/Inf refused before any statistic |\n| MUT-007 | pipeline | every verdict carries a 64-hex contract hash |\n| MUT-008 | schemas | ClaimSpec rejects underpowered surrogate_count (no schema drift) |\n\n## New CI gates\n\n- `hermetic-ci.yml` (lock-integrity, offline tests, offline wheel, artifact-hash)\n- `provenance-sbom.yml` (build + dual SBOM + keyless Sigstore attestation)\n- `mutation-kill.yml` (8/8 or block)\n- `degradation-statistics.yml` (benchmarks + power profile)\n- `openai-2026-validation-grid.yml` — 13 jobs (`01-lock-integrity` … `13-final-verdict`), every install hash-pinned, tests offline; final-verdict needs all twelve.\n\n## Evidence artifacts\n\n`requirements/{ci,dev,fuzz,security}.lock`, `artifacts/sbom/{bsff.spdx.json,bsff.cyclonedx.json,bsff.sbom.sha256}`, `artifacts/adversarial/{mutation_kill_report.json,corpus_matrix.json}`, `artifacts/statistics/power_profile.json`, `artifacts/benchmarks/baseline.json`, `artifacts/wheel_validation.json`, `artifacts/final/openai_2026_validation_verdict.json`.\n\n## Commands run (all green locally)\n\n```\nruff check/format --check src tests tools benchmarks fuzz\npytest -m \"not slow\"                        # 437 passed\nvalidate_lockfiles / generate_sbom --check / validate_provenance\nmutation_kill_gate.py                       # 8/8 killed\nfuzz_signal_inputs / verdict_json / policy_profiles  # 0 crashers\nstatistical_power_profile + validate_power_profile   # PASS\ncompare_benchmark_baseline                  # PASS\nvalidate_wheel_runtime --offline            # PASS\nfinal_validation_verdict.py                 # PASS\nmake openai-2026                            # reproduces the grid locally\n```\n\n## Remaining scientific limitations\n\n- The keyless Sigstore attestation is minted on `push`/`release` (OIDC); on a PR the provenance job runs build + SBOM + subject hashing and the binding is statically verified — the live signature is a release-time artifact.\n- The statistical power profile is bounded Monte-Carlo (N_null=40, N_positive=30) for CI time; the nightly grid can scale it.\n- `STATUS.md`/`MANIFEST.json` retain the repo's existing CI-honest count (the live-count tool's regex matches a literal in a parametrize id — pre-existing, masked, untouched here).\n- Cross-machine degradation comparison is calibration-normalized; a genuinely different CI microarchitecture could still need a baseline refresh.\n\n## Final validation verdict\n\n**PASS** — every deterministic gate is green locally, the 8 intended regressions are killed, the power profile is within thresholds, and the SBOM/provenance binding verifies. No mutant survived, no oracle violated, no artifact drifted.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+  "closed_at": "2026-06-23T12:42:22Z",
+  "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/issues/73/comments",
+  "commits_url": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73/commits",
+  "created_at": "2026-06-23T07:53:21Z",
+  "diff_url": "https://github.com/neuron7xLab/bsff/pull/73.diff",
+  "draft": false,
+  "head": {
+   "label": "neuron7xLab:hardening/openai-2026-validation-grid",
+   "ref": "hardening/openai-2026-validation-grid",
+   "repo": {
+    "allow_forking": true,
+    "archive_url": "https://api.github.com/repos/neuron7xLab/bsff/{archive_format}{/ref}",
+    "archived": false,
+    "assignees_url": "https://api.github.com/repos/neuron7xLab/bsff/assignees{/user}",
+    "blobs_url": "https://api.github.com/repos/neuron7xLab/bsff/git/blobs{/sha}",
+    "branches_url": "https://api.github.com/repos/neuron7xLab/bsff/branches{/branch}",
+    "clone_url": "https://github.com/neuron7xLab/bsff.git",
+    "collaborators_url": "https://api.github.com/repos/neuron7xLab/bsff/collaborators{/collaborator}",
+    "comments_url": "https://api.github.com/repos/neuron7xLab/bsff/comments{/number}",
+    "commits_url": "https://api.github.com/repos/neuron7xLab/bsff/commits{/sha}",
+    "compare_url": "https://api.github.com/repos/neuron7xLab/bsff/compare/{base}...{head}",
+    "contents_url": "https://api.github.com/repos/neuron7xLab/bsff/contents/{+path}",
+    "contributors_url": "https://api.github.com/repos/neuron7xLab/bsff/contributors",
+    "created_at": "2026-06-19T12:45:22Z",
+    "default_branch": "main",
+    "deployments_url": "https://api.github.com/repos/neuron7xLab/bsff/deployments",
+    "description": "The falsification gate for neural-decoding claims — a deterministic, fail-closed CI step that returns a provenance-bound verdict (SURVIVED/REFUTED/UNSUPPORTED/QUARANTINED) for a BCI/EEG signal claim. It does not trust. It tests.",
+    "disabled": false,
+    "downloads_url": "https://api.github.com/repos/neuron7xLab/bsff/downloads",
+    "events_url": "https://api.github.com/repos/neuron7xLab/bsff/events",
+    "fork": false,
+    "forks": 0,
+    "forks_count": 0,
+    "forks_url": "https://api.github.com/repos/neuron7xLab/bsff/forks",
+    "full_name": "neuron7xLab/bsff",
+    "git_commits_url": "https://api.github.com/repos/neuron7xLab/bsff/git/commits{/sha}",
+    "git_refs_url": "https://api.github.com/repos/neuron7xLab/bsff/git/refs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/neuron7xLab/bsff/git/tags{/sha}",
+    "git_url": "git://github.com/neuron7xLab/bsff.git",
+    "has_discussions": false,
+    "has_downloads": false,
+    "has_issues": true,
+    "has_pages": false,
+    "has_projects": true,
+    "has_pull_requests": true,
+    "has_wiki": true,
+    "homepage": null,
+    "hooks_url": "https://api.github.com/repos/neuron7xLab/bsff/hooks",
+    "html_url": "https://github.com/neuron7xLab/bsff",
+    "id": 1274366279,
+    "is_template": false,
+    "issue_comment_url": "https://api.github.com/repos/neuron7xLab/bsff/issues/comments{/number}",
+    "issue_events_url": "https://api.github.com/repos/neuron7xLab/bsff/issues/events{/number}",
+    "issues_url": "https://api.github.com/repos/neuron7xLab/bsff/issues{/number}",
+    "keys_url": "https://api.github.com/repos/neuron7xLab/bsff/keys{/key_id}",
+    "labels_url": "https://api.github.com/repos/neuron7xLab/bsff/labels{/name}",
+    "language": "Python",
+    "languages_url": "https://api.github.com/repos/neuron7xLab/bsff/languages",
+    "license": {
+     "key": "gpl-3.0",
+     "name": "GNU General Public License v3.0",
+     "node_id": "MDc6TGljZW5zZTk=",
+     "spdx_id": "GPL-3.0",
+     "url": "https://api.github.com/licenses/gpl-3.0"
+    },
+    "merges_url": "https://api.github.com/repos/neuron7xLab/bsff/merges",
+    "milestones_url": "https://api.github.com/repos/neuron7xLab/bsff/milestones{/number}",
+    "mirror_url": null,
+    "name": "bsff",
+    "node_id": "R_kgDOS_VJRw",
+    "notifications_url": "https://api.github.com/repos/neuron7xLab/bsff/notifications{?since,all,participating}",
+    "open_issues": 2,
+    "open_issues_count": 2,
+    "owner": {
+     "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+     "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+     "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+     "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+     "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+     "gravatar_id": "",
+     "html_url": "https://github.com/neuron7xLab",
+     "id": 226363063,
+     "login": "neuron7xLab",
+     "node_id": "U_kgDODX4Gtw",
+     "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+     "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+     "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+     "site_admin": false,
+     "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+     "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+     "type": "User",
+     "url": "https://api.github.com/users/neuron7xLab",
+     "user_view_type": "public"
+    },
+    "private": false,
+    "pull_request_creation_policy": "all",
+    "pulls_url": "https://api.github.com/repos/neuron7xLab/bsff/pulls{/number}",
+    "pushed_at": "2026-10-06T03:57:49Z",
+    "releases_url": "https://api.github.com/repos/neuron7xLab/bsff/releases{/id}",
+    "size": 27330,
+    "ssh_url": "git@github.com:neuron7xLab/bsff.git",
+    "stargazers_count": 0,
+    "stargazers_url": "https://api.github.com/repos/neuron7xLab/bsff/stargazers",
+    "statuses_url": "https://api.github.com/repos/neuron7xLab/bsff/statuses/{sha}",
+    "subscribers_url": "https://api.github.com/repos/neuron7xLab/bsff/subscribers",
+    "subscription_url": "https://api.github.com/repos/neuron7xLab/bsff/subscription",
+    "svn_url": "https://github.com/neuron7xLab/bsff",
+    "tags_url": "https://api.github.com/repos/neuron7xLab/bsff/tags",
+    "teams_url": "https://api.github.com/repos/neuron7xLab/bsff/teams",
+    "topics": [
+     "bci",
+     "claim-verification",
+     "eeg",
+     "fail-closed",
+     "falsification",
+     "leakage-detection",
+     "neurotechnology",
+     "open-science",
+     "provenance",
+     "reproducibility",
+     "surrogate-testing",
+     "transfer-entropy"
+    ],
+    "trees_url": "https://api.github.com/repos/neuron7xLab/bsff/git/trees{/sha}",
+    "updated_at": "2026-07-01T20:17:29Z",
+    "url": "https://api.github.com/repos/neuron7xLab/bsff",
+    "visibility": "public",
+    "watchers": 0,
+    "watchers_count": 0,
+    "web_commit_signoff_required": false
+   },
+   "sha": "a968de3764850d10da62ecc6e78ec4e25d27e8d2",
+   "user": {
+    "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+    "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+    "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+    "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+    "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/neuron7xLab",
+    "id": 226363063,
+    "login": "neuron7xLab",
+    "node_id": "U_kgDODX4Gtw",
+    "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+    "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+    "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+    "type": "User",
+    "url": "https://api.github.com/users/neuron7xLab",
+    "user_view_type": "public"
+   }
+  },
+  "html_url": "https://github.com/neuron7xLab/bsff/pull/73",
+  "id": 3918096461,
+  "issue_url": "https://api.github.com/repos/neuron7xLab/bsff/issues/73",
+  "labels": [],
+  "locked": false,
+  "merge_commit_sha": "3c4112ab2bc48589a2e5613ae59b72439ded243d",
+  "merged_at": "2026-06-23T12:42:22Z",
+  "milestone": null,
+  "node_id": "PR_kwDOS_VJR87piWhN",
+  "number": 73,
+  "patch_url": "https://github.com/neuron7xLab/bsff/pull/73.patch",
+  "requested_reviewers": [],
+  "requested_teams": [],
+  "review_comment_url": "https://api.github.com/repos/neuron7xLab/bsff/pulls/comments{/number}",
+  "review_comments_url": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73/comments",
+  "state": "closed",
+  "statuses_url": "https://api.github.com/repos/neuron7xLab/bsff/statuses/a968de3764850d10da62ecc6e78ec4e25d27e8d2",
+  "title": "OpenAI-2026 hardening grid: hermetic CI, signed provenance+SBOM, mutation 8/8, fuzz/property/chaos, power, degradation, API contract",
+  "updated_at": "2026-06-30T10:45:02Z",
+  "url": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73",
+  "user": {
+   "avatar_url": "https://avatars.githubusercontent.com/u/226363063?v=4",
+   "events_url": "https://api.github.com/users/neuron7xLab/events{/privacy}",
+   "followers_url": "https://api.github.com/users/neuron7xLab/followers",
+   "following_url": "https://api.github.com/users/neuron7xLab/following{/other_user}",
+   "gists_url": "https://api.github.com/users/neuron7xLab/gists{/gist_id}",
+   "gravatar_id": "",
+   "html_url": "https://github.com/neuron7xLab",
+   "id": 226363063,
+   "login": "neuron7xLab",
+   "node_id": "U_kgDODX4Gtw",
+   "organizations_url": "https://api.github.com/users/neuron7xLab/orgs",
+   "received_events_url": "https://api.github.com/users/neuron7xLab/received_events",
+   "repos_url": "https://api.github.com/users/neuron7xLab/repos",
+   "site_admin": false,
+   "starred_url": "https://api.github.com/users/neuron7xLab/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/neuron7xLab/subscriptions",
+   "type": "User",
+   "url": "https://api.github.com/users/neuron7xLab",
+   "user_view_type": "public"
+  }
+ },
+ "review_comments": [
+  {
+   "_links": {
+    "html": {
+     "href": "https://github.com/neuron7xLab/bsff/pull/73#discussion_r3457971557"
+    },
+    "pull_request": {
+     "href": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73"
+    },
+    "self": {
+     "href": "https://api.github.com/repos/neuron7xLab/bsff/pulls/comments/3457971557"
+    }
+   },
+   "author_association": "NONE",
+   "body": "## CodeQL / Unused global variable\n\nThe global variable '_installed' is not used.\n\n[Show more details](https://github.com/neuron7xLab/bsff/security/code-scanning/54)",
+   "commit_id": "a968de3764850d10da62ecc6e78ec4e25d27e8d2",
+   "copilot_code_review_severity": null,
+   "copilot_code_review_sources": [],
+   "created_at": "2026-06-23T07:55:44Z",
+   "diff_hunk": "@@ -0,0 +1,103 @@\n+# SPDX-License-Identifier: GPL-3.0-or-later\n+# Copyright (c) 2026 Yaroslav Vasylenko / neuron7xLab\n+\"\"\"Offline guard: fail closed on any outbound network during validation.\n+\n+A falsification verdict that secretly phoned home — for data, a model, or a clock —\n+is not reproducible and not auditable. This installs a process-wide block on\n+*external* socket connections (TCP/UDP to non-loopback addresses) while leaving\n+loopback and AF_UNIX sockets alone, so in-process IPC, coverage, and subprocess\n+machinery keep working. Any hidden `requests`/`urllib`/`httpx`/`socket` call to the\n+outside world raises ``NetworkAccessError`` instead of silently succeeding.\n+\n+Used by ``tests/conftest.py`` (enabled by default; opt out per-test with\n+``@pytest.mark.allow_network`` or globally with ``--allow-network``) and callable\n+directly by tools that must prove they ran offline.\n+\"\"\"\n+\n+from __future__ import annotations\n+\n+import socket\n+from collections.abc import Iterator\n+from contextlib import contextmanager\n+\n+_LOOPBACK_HOSTS = frozenset({\"localhost\", \"::1\", \"0.0.0.0\", \"\", \"[::1]\"})\n+_LOOPBACK_PREFIXES = (\"127.\",)\n+_real_connect = socket.socket.connect\n+_real_connect_ex = socket.socket.connect_ex\n+_real_create_connection = socket.create_connection\n+_installed = False\n+\n+\n+class NetworkAccessError(RuntimeError):\n+    \"\"\"Raised when offline mode is active and code attempts external network I/O.\"\"\"\n+\n+\n+def _host_of(address: object) -> str:\n+    if isinstance(address, tuple) and address:\n+        return str(address[0])\n+    return str(address)\n+\n+\n+def _is_local(address: object) -> bool:\n+    host = _host_of(address)\n+    return host in _LOOPBACK_HOSTS or host.startswith(_LOOPBACK_PREFIXES)\n+\n+\n+def _guarded_connect(self: socket.socket, address: object) -> object:  # type: ignore[override]\n+    if self.family in (socket.AF_INET, socket.AF_INET6) and not _is_local(address):\n+        raise NetworkAccessError(f\"offline mode: external connect to {address!r} is forbidden\")\n+    return _real_connect(self, address)\n+\n+\n+def _guarded_connect_ex(self: socket.socket, address: object) -> object:  # type: ignore[override]\n+    if self.family in (socket.AF_INET, socket.AF_INET6) and not _is_local(address):\n+        raise NetworkAccessError(f\"offline mode: external connect_ex to {address!r} is forbidden\")\n+    return _real_connect_ex(self, address)\n+\n+\n+def _guarded_create_connection(address: object, *args: object, **kwargs: object) -> object:\n+    if not _is_local(address):\n+        raise NetworkAccessError(f\"offline mode: external connection to {address!r} is forbidden\")\n+    return _real_create_connection(address, *args, **kwargs)  # type: ignore[arg-type]\n+\n+\n+def install() -> None:\n+    \"\"\"Activate the offline guard process-wide (idempotent).\"\"\"\n+    global _installed\n+    if _installed:\n+        return\n+    socket.socket.connect = _guarded_connect  # type: ignore[method-assign,assignment]\n+    socket.socket.connect_ex = _guarded_connect_ex  # type: ignore[method-assign,assignment]\n+    socket.create_connection = _guarded_create_connection  # type: ignore[assignment]\n+    _installed = True",
+   "html_url": "https://github.com/neuron7xLab/bsff/pull/73#discussion_r3457971557",
+   "id": 3457971557,
+   "is_copilot_code_review": false,
+   "line": 72,
+   "node_id": "PRRC_kwDOS_VJR87OHHVl",
+   "original_commit_id": "9e9f6c9d24d19747e047211cd9ccd69cc2762518",
+   "original_line": 72,
+   "original_position": 72,
+   "original_start_line": null,
+   "path": "tools/network_guard.py",
+   "position": 72,
+   "pull_request_review_id": 4551130223,
+   "pull_request_url": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73",
+   "reactions": {
+    "+1": 0,
+    "-1": 0,
+    "confused": 0,
+    "eyes": 0,
+    "heart": 0,
+    "hooray": 0,
+    "laugh": 0,
+    "rocket": 0,
+    "total_count": 0,
+    "url": "https://api.github.com/repos/neuron7xLab/bsff/pulls/comments/3457971557/reactions"
+   },
+   "side": "RIGHT",
+   "start_line": null,
+   "start_side": null,
+   "subject_type": "line",
+   "updated_at": "2026-06-23T07:55:44Z",
+   "url": "https://api.github.com/repos/neuron7xLab/bsff/pulls/comments/3457971557",
+   "user": {
+    "avatar_url": "https://avatars.githubusercontent.com/in/57789?v=4",
+    "events_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/events{/privacy}",
+    "followers_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/followers",
+    "following_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/following{/other_user}",
+    "gists_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/apps/github-advanced-security",
+    "id": 62310815,
+    "login": "github-advanced-security[bot]",
+    "node_id": "MDM6Qm90NjIzMTA4MTU=",
+    "organizations_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/orgs",
+    "received_events_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/received_events",
+    "repos_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/subscriptions",
+    "type": "Bot",
+    "url": "https://api.github.com/users/github-advanced-security%5Bbot%5D",
+    "user_view_type": "public"
+   }
+  }
+ ],
+ "reviews": [
+  {
+   "_links": {
+    "html": {
+     "href": "https://github.com/neuron7xLab/bsff/pull/73#pullrequestreview-4551130223"
+    },
+    "pull_request": {
+     "href": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73"
+    }
+   },
+   "author_association": "NONE",
+   "body": "",
+   "commit_id": "9e9f6c9d24d19747e047211cd9ccd69cc2762518",
+   "copilot_code_review_effort": null,
+   "html_url": "https://github.com/neuron7xLab/bsff/pull/73#pullrequestreview-4551130223",
+   "id": 4551130223,
+   "is_copilot_code_review": false,
+   "node_id": "PRR_kwDOS_VJR88AAAABD0S8bw",
+   "pull_request_url": "https://api.github.com/repos/neuron7xLab/bsff/pulls/73",
+   "state": "COMMENTED",
+   "submitted_at": "2026-06-23T07:55:44Z",
+   "user": {
+    "avatar_url": "https://avatars.githubusercontent.com/in/57789?v=4",
+    "events_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/events{/privacy}",
+    "followers_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/followers",
+    "following_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/following{/other_user}",
+    "gists_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/gists{/gist_id}",
+    "gravatar_id": "",
+    "html_url": "https://github.com/apps/github-advanced-security",
+    "id": 62310815,
+    "login": "github-advanced-security[bot]",
+    "node_id": "MDM6Qm90NjIzMTA4MTU=",
+    "organizations_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/orgs",
+    "received_events_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/received_events",
+    "repos_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/repos",
+    "site_admin": false,
+    "starred_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/github-advanced-security%5Bbot%5D/subscriptions",
+    "type": "Bot",
+    "url": "https://api.github.com/users/github-advanced-security%5Bbot%5D",
+    "user_view_type": "public"
+   }
+  }
+ ]
+}
